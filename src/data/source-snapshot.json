@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T17:48:31.061Z",
+  "generatedAt": "2026-11-28T17:52:57.831Z",
   "records": [
     {
       "sourceId": "source-discovery-eu-news",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -15,7 +15,7 @@
     },
     {
       "sourceId": "source-discovery-de-press",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
@@ -27,7 +27,7 @@
     },
     {
       "sourceId": "source-ai-governance",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -39,7 +39,7 @@
     },
     {
       "sourceId": "source-ai-enforcement-framework",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -51,7 +51,7 @@
     },
     {
       "sourceId": "source-market-surveillance",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -63,7 +63,7 @@
     },
     {
       "sourceId": "source-ai-office",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -75,7 +75,7 @@
     },
     {
       "sourceId": "source-gpai-qa",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -87,7 +87,7 @@
     },
     {
       "sourceId": "source-fundamental-rights-request-channel",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -99,20 +99,19 @@
     },
     {
       "sourceId": "source-independent-expert-support",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
-      "attempts": 2,
+      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "AI Act enforcement gets independent expert support | Shaping Europe’s digital future",
       "contentHash": "7ac0f12519c52fb46e39e107323dfba37c5ef0be5f29b80219f1bcc124fb08d6",
       "ok": true,
-      "retryAfterSeconds": 10,
       "previousContentHash": "7ac0f12519c52fb46e39e107323dfba37c5ef0be5f29b80219f1bcc124fb08d6",
       "contentChanged": false
     },
     {
       "sourceId": "source-ai-scientific-panel",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -124,7 +123,7 @@
     },
     {
       "sourceId": "source-ai-enforcement-start",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "application/pdf",
@@ -135,7 +134,7 @@
     },
     {
       "sourceId": "source-dma-investigations",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "application/pdf",
@@ -146,7 +145,7 @@
     },
     {
       "sourceId": "source-dsa-enforcement",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
@@ -158,7 +157,7 @@
     },
     {
       "sourceId": "source-germany-ai-act-role",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
@@ -170,7 +169,7 @@
     },
     {
       "sourceId": "source-germany-ai-act-complaints",
-      "checkedAt": "2026-11-28T17:48:31.061Z",
+      "checkedAt": "2026-11-28T17:52:57.831Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
