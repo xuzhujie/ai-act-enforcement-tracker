@@ -1,9 +1,14 @@
 import rawEditorialReview from '../data/editorial-review.json'
+import rawAutomatedEditorialReview from '../data/auto-editorial-review.json'
 import type { DataValidationIssue, EditorialReviewRecord, Matter, ReviewStatus } from '../types'
 
 export type EditorialReviewRegistry = Record<string, EditorialReviewRecord>
 
-export const editorialReview = rawEditorialReview as EditorialReviewRegistry
+export function mergeEditorialReviews(baseReview: EditorialReviewRegistry, automatedReview: EditorialReviewRegistry): EditorialReviewRegistry {
+  return { ...baseReview, ...automatedReview }
+}
+
+export const editorialReview = mergeEditorialReviews(rawEditorialReview as EditorialReviewRegistry, rawAutomatedEditorialReview as EditorialReviewRegistry)
 
 export function getReviewStatus(matterId: string, review: EditorialReviewRegistry = editorialReview): ReviewStatus {
   return review[matterId]?.status ?? 'needs-review'

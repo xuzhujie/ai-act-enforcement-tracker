@@ -1,8 +1,16 @@
 import { describe, expect, it } from 'vitest'
 import { aiActMatters, excludedMatters } from '../data/seed'
-import { getReviewableMatters, validateEditorialReview } from './editorialReview'
+import { getReviewableMatters, mergeEditorialReviews, validateEditorialReview } from './editorialReview'
 
 describe('editorial review gate', () => {
+  it('merges automated review records over the manual registry by matter id', () => {
+    const manual = { matter: { status: 'needs-review' as const, reviewedAt: '2026-11-20', reviewer: 'human', note: 'old' } }
+    const automated = { auto: { status: 'verified' as const, reviewedAt: '2026-11-29', reviewer: 'automation:official-source-rules', note: 'automatic' } }
+
+    expect(mergeEditorialReviews(manual, automated)).toEqual({ ...manual, ...automated })
+    expect(mergeEditorialReviews({ matter: manual.matter }, { matter: automated.auto })).toEqual({ matter: automated.auto })
+  })
+
   it('returns only verified matters for KPI views', () => {
     const matters = [
       { ...aiActMatters[0], id: 'verified-matter' },
