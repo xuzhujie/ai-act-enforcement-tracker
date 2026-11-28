@@ -1,159 +1,155 @@
 {
-  "generatedAt": "2026-11-28T16:54:56.969Z",
+  "generatedAt": "2026-11-28T17:35:56.936Z",
   "records": [
     {
+      "sourceId": "source-discovery-eu-news",
+      "checkedAt": "2026-11-28T17:35:56.936Z",
+      "attempts": 1,
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "title": "News & Views | Shaping Europe’s digital future",
+      "contentHash": "c6279f5b036ed828526085d6f17147d9234d0698650d2aac3f56b4fad8ca9fb4",
+      "ok": true
+    },
+    {
+      "sourceId": "source-discovery-de-press",
+      "checkedAt": "2026-11-28T17:35:56.936Z",
+      "attempts": 1,
+      "httpStatus": 200,
+      "contentType": "text/html;charset=utf-8",
+      "title": "Bundesnetzagentur - Pressemitteilungen",
+      "contentHash": "2ecc608920934159ba3cd9dfb71161b15c1f0b122bb8a802cb33f0e64b60a2fb",
+      "ok": true
+    },
+    {
       "sourceId": "source-ai-governance",
-      "checkedAt": "2026-11-28T16:54:56.969Z",
+      "checkedAt": "2026-11-28T17:35:56.936Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "Governance and enforcement of the AI Act | Shaping Europe’s digital future",
-      "contentHash": "f6e2e106cc2b5d8e6da5f94f46b6741abbf7782dd5a1ac2f92397006c2bc3932",
-      "ok": true,
-      "previousContentHash": "f6e2e106cc2b5d8e6da5f94f46b6741abbf7782dd5a1ac2f92397006c2bc3932",
-      "contentChanged": false
+      "contentHash": "a2d0a0ee018112bd69572dd4e519c2ff6936c7d75a26cb834a74766763b08a2d",
+      "ok": true
     },
     {
       "sourceId": "source-ai-enforcement-framework",
-      "checkedAt": "2026-11-28T16:54:56.969Z",
+      "checkedAt": "2026-11-28T17:35:56.936Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "The enforcement framework of the AI Act | Shaping Europe’s digital future",
-      "contentHash": "d6e952f26aedc328f10402afa4cb3b325279e854f4b571d59542953849757738",
-      "ok": true,
-      "previousContentHash": "d6e952f26aedc328f10402afa4cb3b325279e854f4b571d59542953849757738",
-      "contentChanged": false
+      "contentHash": "8cdb40f4224cf386395388c605510128634b9659dd9023efd33aa0e9fba42caf",
+      "ok": true
     },
     {
       "sourceId": "source-market-surveillance",
-      "checkedAt": "2026-11-28T16:54:56.969Z",
+      "checkedAt": "2026-11-28T17:35:56.936Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "Market Surveillance Authorities under the AI Act | Shaping Europe’s digital future",
-      "contentHash": "5248d1e2a790429de46fd2957b53138cb01352a94c324b898dc49e6fbb93edb5",
-      "ok": true,
-      "previousContentHash": "5248d1e2a790429de46fd2957b53138cb01352a94c324b898dc49e6fbb93edb5",
-      "contentChanged": false
+      "contentHash": "71bb8437e799c3ae0ab5be574ecbb607afaf3dcbf7c476502385d41c6f076e53",
+      "ok": true
     },
     {
       "sourceId": "source-ai-office",
-      "checkedAt": "2026-11-28T16:54:56.969Z",
+      "checkedAt": "2026-11-28T17:35:56.936Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "European AI Office | Shaping Europe’s digital future",
-      "contentHash": "692af5b236104fe8b82648a8fe26cec7ad7cb89a964ac77a30b92bd5f9da0b81",
-      "ok": true,
-      "previousContentHash": "692af5b236104fe8b82648a8fe26cec7ad7cb89a964ac77a30b92bd5f9da0b81",
-      "contentChanged": false
+      "contentHash": "e31ab3c87fb3a22d22c63f607bc93fab99ac977c782e5a602140b47713722ac4",
+      "ok": true
     },
     {
       "sourceId": "source-gpai-qa",
-      "checkedAt": "2026-11-28T16:54:56.969Z",
+      "checkedAt": "2026-11-28T17:35:56.936Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "General-Purpose AI Models in the AI Act – Questions & Answers | Shaping Europe’s digital future",
-      "contentHash": "4a0bb03c455cde8b3f1ab1122e22388417909a75b72d208888fd558d43966647",
-      "ok": true,
-      "previousContentHash": "4a0bb03c455cde8b3f1ab1122e22388417909a75b72d208888fd558d43966647",
-      "contentChanged": false
+      "contentHash": "afd58bc67e7c9ffc069a99c3f66d8f46ee4f6e965fbb7d0a55aca4c3564307c2",
+      "ok": true
     },
     {
       "sourceId": "source-fundamental-rights-request-channel",
-      "checkedAt": "2026-11-28T16:54:56.969Z",
+      "checkedAt": "2026-11-28T17:35:56.936Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "AI Act request channel for national fundamental rights authorities | Shaping Europe’s digital future",
-      "contentHash": "57bd0deb5844fe19e32f75442a12db30e1f77574a6fab1c98189d98e026f0bac",
-      "ok": true,
-      "previousContentHash": "57bd0deb5844fe19e32f75442a12db30e1f77574a6fab1c98189d98e026f0bac",
-      "contentChanged": false
+      "contentHash": "f3eacf750736d236115c7bd2d2a9daf92f2c81b28337316a0fefb02448247e3f",
+      "ok": true
     },
     {
       "sourceId": "source-independent-expert-support",
-      "checkedAt": "2026-11-28T16:54:56.969Z",
-      "attempts": 1,
+      "checkedAt": "2026-11-28T17:35:56.936Z",
+      "attempts": 2,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "AI Act enforcement gets independent expert support | Shaping Europe’s digital future",
-      "contentHash": "c0e27e9ad237fb2dac6ce3481e0dd2bfbbb988aeef1562df7597b706ad8a6e7c",
+      "contentHash": "7ac0f12519c52fb46e39e107323dfba37c5ef0be5f29b80219f1bcc124fb08d6",
       "ok": true,
-      "previousContentHash": "c0e27e9ad237fb2dac6ce3481e0dd2bfbbb988aeef1562df7597b706ad8a6e7c",
-      "contentChanged": false
+      "retryAfterSeconds": 10
     },
     {
       "sourceId": "source-ai-scientific-panel",
-      "checkedAt": "2026-11-28T16:54:56.969Z",
-      "attempts": 1,
+      "checkedAt": "2026-11-28T17:35:56.936Z",
+      "attempts": 2,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "Special meeting of the AI Scientific Panel | Shaping Europe’s digital future",
-      "contentHash": "3713dfb7d31230517eed741c59203366634749b87ee54ff285cefaf37255b68e",
+      "contentHash": "8226391ecb5e0c817737cf8752887f45edb7fdb2cf96614c1d5c25d02e6a25f9",
       "ok": true,
-      "previousContentHash": "3713dfb7d31230517eed741c59203366634749b87ee54ff285cefaf37255b68e",
-      "contentChanged": false
+      "retryAfterSeconds": 9.88
     },
     {
       "sourceId": "source-ai-enforcement-start",
-      "checkedAt": "2026-11-28T16:54:56.969Z",
+      "checkedAt": "2026-11-28T17:35:56.936Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "application/pdf",
       "contentHash": "bed58f38b49358f65e049c7cb866b631711bcc4f3893c492315c2f8616af460b",
-      "ok": true,
-      "previousContentHash": "bed58f38b49358f65e049c7cb866b631711bcc4f3893c492315c2f8616af460b",
-      "contentChanged": false
+      "ok": true
     },
     {
       "sourceId": "source-dma-investigations",
-      "checkedAt": "2026-11-28T16:54:56.969Z",
+      "checkedAt": "2026-11-28T17:35:56.936Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "application/pdf",
       "contentHash": "79abf82357780860feb7f154cd2052a2d8d2dbb24c5c91220e5223990b252450",
-      "ok": true,
-      "previousContentHash": "79abf82357780860feb7f154cd2052a2d8d2dbb24c5c91220e5223990b252450",
-      "contentChanged": false
+      "ok": true
     },
     {
       "sourceId": "source-dsa-enforcement",
-      "checkedAt": "2026-11-28T16:54:56.969Z",
+      "checkedAt": "2026-11-28T17:35:56.936Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "The enforcement framework under the Digital Services Act | Shaping Europe’s digital future",
-      "contentHash": "1cac056b9af526816652820a0d5ebfaf8ab92e1cd57262872f7d504a2981f1d5",
-      "ok": true,
-      "previousContentHash": "1cac056b9af526816652820a0d5ebfaf8ab92e1cd57262872f7d504a2981f1d5",
-      "contentChanged": false
+      "contentHash": "7754848439eef8f2769d89be3d9503408d86d46357b482200de43ae82c32c42e",
+      "ok": true
     },
     {
       "sourceId": "source-germany-ai-act-role",
-      "checkedAt": "2026-11-28T16:54:56.969Z",
+      "checkedAt": "2026-11-28T17:35:56.936Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
       "title": "Bundesnetzagentur - Press - Bundesnetzagentur takes on key role in implementation of AI Act",
       "contentHash": "e97d9300263046fb156e8c6ff36bc066d1622b1e93d5f65bc9cbc5fe40c0b39d",
-      "ok": true,
-      "previousContentHash": "e97d9300263046fb156e8c6ff36bc066d1622b1e93d5f65bc9cbc5fe40c0b39d",
-      "contentChanged": false
+      "ok": true
     },
     {
       "sourceId": "source-germany-ai-act-complaints",
-      "checkedAt": "2026-11-28T16:54:56.969Z",
+      "checkedAt": "2026-11-28T17:35:56.936Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
       "title": "Bundesnetzagentur - Central point for complaints",
       "contentHash": "19becc91a42da69765adf1674e57cc3673bb297b2b548aecd98ba4be736493c9",
-      "ok": true,
-      "previousContentHash": "19becc91a42da69765adf1674e57cc3673bb297b2b548aecd98ba4be736493c9",
-      "contentChanged": false
+      "ok": true
     }
   ]
 }

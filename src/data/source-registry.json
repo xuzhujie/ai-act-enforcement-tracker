@@ -1,5 +1,21 @@
 [
   {
+    "id": "source-discovery-eu-news",
+    "title": "European Commission DG CONNECT news feed (AI Act discovery)",
+    "url": "https://digital-strategy.ec.europa.eu/en/news",
+    "publisher": "European Commission · DG CONNECT",
+    "evidenceLevel": "authority-page",
+    "refreshIntervalDays": 1
+  },
+  {
+    "id": "source-discovery-de-press",
+    "title": "Bundesnetzagentur press releases (AI Act discovery)",
+    "url": "https://www.bundesnetzagentur.de/DE/Allgemeines/Presse/Pressemitteilungen/start.html",
+    "publisher": "Bundesnetzagentur",
+    "evidenceLevel": "authority-page",
+    "refreshIntervalDays": 1
+  },
+  {
     "id": "source-ai-governance",
     "title": "Governance and enforcement of the AI Act",
     "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-governance-and-enforcement",
