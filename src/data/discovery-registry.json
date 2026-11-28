@@ -1,0 +1,28 @@
+[
+  {
+    "id": "discovery-eu-news",
+    "indexUrl": "https://digital-strategy.ec.europa.eu/en/news",
+    "allowedHost": "digital-strategy.ec.europa.eu",
+    "articlePathPrefix": "/en/news/",
+    "authorityLane": "ai-office",
+    "authorityName": "European Commission · AI Office",
+    "primaryAuthorityId": "ai-office",
+    "publisher": "European Commission · DG CONNECT",
+    "refreshIntervalDays": 1
+  },
+  {
+    "id": "discovery-de-press",
+    "indexUrl": "https://www.bundesnetzagentur.de/DE/Allgemeines/Presse/Pressemitteilungen/start.html",
+    "allowedHost": "www.bundesnetzagentur.de",
+    "articlePathPrefixes": [
+      "/DE/Allgemeines/Presse/Pressemitteilungen/",
+      "/SharedDocs/Pressemitteilungen/"
+    ],
+    "authorityLane": "member-state-msa",
+    "authorityName": "Bundesnetzagentur",
+    "primaryAuthorityId": "msa-de",
+    "memberState": "DE",
+    "publisher": "Bundesnetzagentur",
+    "refreshIntervalDays": 1
+  }
+]

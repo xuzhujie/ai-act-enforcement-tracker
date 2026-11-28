@@ -1,5 +1,6 @@
 import type { AuthorityProfile, Event, Matter } from '../types'
 import { getSource } from './sourceRegistry'
+import rawAutomatedMatters from './auto-matters.json'
 
 export const VERIFIED_ON = '2026-11-20'
 
@@ -276,6 +277,8 @@ export const aiActMatters: Matter[] = [
   },
 ]
 
+export const autoMatters = rawAutomatedMatters as Matter[]
+
 export const excludedMatters: Matter[] = [
   {
     id: 'dma-non-compliance-investigations',
@@ -413,4 +416,5 @@ export const authorities: AuthorityProfile[] = [
   ...authorityDirectory,
 ]
 
-export const seedMatters: Matter[] = [...aiActMatters, ...excludedMatters]
+export const allAiActMatters: Matter[] = [...aiActMatters, ...autoMatters]
+export const seedMatters: Matter[] = [...allAiActMatters, ...excludedMatters]
