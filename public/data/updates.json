@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-11-28",
-  "source": "ai-act-enforcement-tracker src/data/seed.ts",
+  "source": "ai-act-enforcement-tracker src/data/seed.ts + src/data/auto-matters.json",
   "items": [
     {
       "title": "AI Act governance and enforcement architecture",
