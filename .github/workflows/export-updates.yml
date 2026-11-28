@@ -6,7 +6,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['src/data/seed.ts']
+    paths:
+      - 'src/data/seed.ts'
+      - 'src/data/auto-matters.json'
 
 permissions:
   contents: write

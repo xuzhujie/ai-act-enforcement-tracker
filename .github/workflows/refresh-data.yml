@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency:
   group: refresh-official-sources
@@ -26,19 +25,22 @@ jobs:
           cache: npm
       - name: Install dependencies
         run: npm ci
+      - name: Discover and classify official AI Act updates
+        run: npm run ingest:data -- --allow-failures --max-items 30 --retries 2 --retry-delay-ms 600 --concurrency 4
       - name: Refresh official sources
         run: npm run refresh:data -- --allow-failures --retries 2 --retry-delay-ms 500 --concurrency 4
       - name: Validate refreshed snapshot
         run: npm run validate:data
-      - name: Open refresh pull request
-        uses: peter-evans/create-pull-request@v8
-        with:
-          branch: bot/refresh-official-sources
-          delete-branch: true
-          commit-message: 'chore: refresh official source snapshot'
-          title: 'chore: refresh official source snapshot'
-          body: |
-            Automated refresh of the official AI Act, AI Office, Member State market-surveillance, DMA, and DSA source snapshot.
-
-            Review failed or stale source records before merging. This workflow does not add new enforcement matters automatically.
-          add-paths: src/data/source-snapshot.json
+      - name: Export machine-readable updates feed
+        run: npm run export:updates
+      - name: Commit and push generated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/auto-matters.json src/data/auto-sources.json src/data/auto-editorial-review.json src/data/source-snapshot.json public/data/updates.json
+          if git diff --cached --quiet; then
+            echo "no generated-data changes"
+          else
+            git commit -m "data: auto-ingest official AI Act updates"
+            git push
+          fi
