@@ -1,8 +1,17 @@
 import { describe, expect, it } from 'vitest'
-import { extractTitle, parseArgs, refreshSources } from './refresh-sources.mjs'
-import { validateRegistryAndSnapshot } from './validate-data.mjs'
+import { extractTitle, mergeSourceManifests, parseArgs, refreshSources } from './refresh-sources.mjs'
+import { mergeSourceManifests as mergeValidatedSourceManifests, validateGeneratedArtifacts, validateRegistryAndSnapshot } from './validate-data.mjs'
 
 describe('refresh-sources', () => {
+  it('combines the base registry with generated official sources', () => {
+    const base = [{ id: 'base', url: 'https://example.com/base' }]
+    const automated = [{ id: 'auto', url: 'https://example.com/auto' }]
+
+    expect(mergeSourceManifests(base, automated)).toEqual([...base, ...automated])
+    expect(mergeSourceManifests(base, [{ ...automated[0], url: 'https://example.com/updated' }])).toHaveLength(2)
+    expect(mergeValidatedSourceManifests(base, automated)).toEqual([...base, ...automated])
+  })
+
   it('extracts and decodes an HTML title', () => {
     expect(extractTitle('<html><head><title>  Official &amp; source  </title></head></html>')).toBe('Official & source')
   })
@@ -96,6 +105,20 @@ describe('refresh-sources', () => {
     )
 
     expect(issues.map((issue) => issue.code)).toEqual(expect.arrayContaining(['duplicate-source-id', 'source-url-not-https', 'invalid-evidence-level', 'snapshot-source-not-in-registry', 'missing-snapshot-record']))
+  })
+
+  it('validates generated Matter/source/review joins before publication', () => {
+    const source = { id: 'auto-source', url: 'https://example.com/auto', title: 'Auto source', publisher: 'Example', evidenceLevel: 'official-announcement' }
+    const matter = {
+      id: 'auto-matter',
+      regime: 'ai-act',
+      sources: [source],
+      events: [{ sourceIds: ['auto-source'] }],
+    }
+    const review = { 'auto-matter': { status: 'verified', reviewedAt: '2026-11-29', reviewer: 'automation:official-source-rules', note: 'automatic' } }
+
+    expect(validateGeneratedArtifacts([matter], [source], review)).toEqual([])
+    expect(validateGeneratedArtifacts([{ ...matter, sources: [] }], [source], review).map((item) => item.code)).toContain('generated-matter-without-source')
   })
 
   it('rejects a successful but stale source snapshot', () => {

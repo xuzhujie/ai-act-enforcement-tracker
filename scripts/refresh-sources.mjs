@@ -5,6 +5,7 @@ import path from 'node:path'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const DEFAULT_MANIFEST = path.join(ROOT, 'src/data/source-registry.json')
+const DEFAULT_AUTOMATED_MANIFEST = path.join(ROOT, 'src/data/auto-sources.json')
 const DEFAULT_OUTPUT = path.join(ROOT, 'src/data/source-snapshot.json')
 const DEFAULT_RETRIES = 2
 const DEFAULT_RETRY_DELAY_MS = 500
@@ -18,6 +19,12 @@ export function extractTitle(html) {
 
 function hashContent(body) {
   return createHash('sha256').update(body).digest('hex')
+}
+
+export function mergeSourceManifests(baseSources, automatedSources) {
+  const byId = new Map((baseSources ?? []).map((source) => [source.id, source]))
+  for (const source of automatedSources ?? []) byId.set(source.id, source)
+  return [...byId.values()]
 }
 
 export function parseArgs(argv) {
@@ -165,7 +172,10 @@ async function main() {
   }
   const manifestPath = options.manifestPath ?? DEFAULT_MANIFEST
   const outputPath = options.outputPath ?? DEFAULT_OUTPUT
-  const sources = await readJson(manifestPath)
+  const sources = mergeSourceManifests(
+    await readJson(manifestPath),
+    await readOptionalJson(DEFAULT_AUTOMATED_MANIFEST) ?? [],
+  )
   const previousSnapshot = await readOptionalJson(outputPath)
   const fetchImpl = options.fixturePath ? await fixtureFetch(options.fixturePath) : fetch
   const snapshot = await refreshSources({ sources, fetchImpl, timeoutMs: options.timeoutMs, retries: options.retries, retryDelayMs: options.retryDelayMs, concurrency: options.concurrency, previousSnapshot })
