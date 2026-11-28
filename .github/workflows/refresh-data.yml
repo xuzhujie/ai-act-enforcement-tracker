@@ -31,6 +31,12 @@ jobs:
         run: npm run refresh:data -- --allow-failures --retries 2 --retry-delay-ms 500 --concurrency 4
       - name: Validate refreshed snapshot
         run: npm run validate:data
+      - name: Run full automated data check
+        run: npm test -- --run
+      - name: Build production bundle
+        run: npm run build
+      - name: Run built-site smoke test
+        run: npm run smoke
       - name: Export machine-readable updates feed
         run: npm run export:updates
       - name: Commit and push generated data
