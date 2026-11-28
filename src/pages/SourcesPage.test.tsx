@@ -13,9 +13,10 @@ const source: Source = {
   refreshIntervalDays: 7,
 }
 
+const freshCheckedAt = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString()
 const snapshot: SourceRefreshSnapshot = {
-  generatedAt: '2026-11-20T00:00:00.000Z',
-  records: [{ sourceId: source.id, checkedAt: '2026-11-19T00:00:00.000Z', httpStatus: 200, ok: true }],
+  generatedAt: freshCheckedAt,
+  records: [{ sourceId: source.id, checkedAt: freshCheckedAt, httpStatus: 200, ok: true }],
 }
 
 describe('SourcesPage', () => {
@@ -39,5 +40,16 @@ describe('SourcesPage', () => {
     expect(screen.getByText('来源刷新失败 1 个')).toBeTruthy()
     expect(screen.getByText(/HTTP 429 after 3 attempts/)).toBeTruthy()
     expect(screen.getByText(/重试等待 4 秒/)).toBeTruthy()
+  })
+
+  it('surfaces content changes separately from reachability', () => {
+    const changedSnapshot: SourceRefreshSnapshot = {
+      ...snapshot,
+      records: [{ ...snapshot.records[0], contentHash: 'new-hash', previousContentHash: 'old-hash', contentChanged: true }],
+    }
+
+    render(<SourcesPage matters={aiActMatters} sources={[source]} snapshot={changedSnapshot} validationIssues={[]} />)
+
+    expect(screen.getByText('内容已变化')).toBeTruthy()
   })
 })
