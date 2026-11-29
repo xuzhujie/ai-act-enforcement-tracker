@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-28T17:52:57.831Z",
+  "generatedAt": "2026-11-29T14:17:14.825Z",
   "records": [
     {
       "sourceId": "source-discovery-eu-news",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "checkedAt": "2026-11-29T14:17:14.825Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "News & Views | Shaping Europe’s digital future",
-      "contentHash": "c6279f5b036ed828526085d6f17147d9234d0698650d2aac3f56b4fad8ca9fb4",
+      "contentHash": "75e65f2e5342210dc592b61e00e3b480d18dc753488e59d86011730c8c83e861",
       "ok": true,
       "previousContentHash": "c6279f5b036ed828526085d6f17147d9234d0698650d2aac3f56b4fad8ca9fb4",
-      "contentChanged": false
+      "contentChanged": true
     },
     {
       "sourceId": "source-discovery-de-press",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "checkedAt": "2026-11-29T14:17:14.825Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
@@ -27,103 +27,105 @@
     },
     {
       "sourceId": "source-ai-governance",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "checkedAt": "2026-11-29T14:17:14.825Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "Governance and enforcement of the AI Act | Shaping Europe’s digital future",
-      "contentHash": "a2d0a0ee018112bd69572dd4e519c2ff6936c7d75a26cb834a74766763b08a2d",
+      "contentHash": "e14d8749aecca30ca9a20935de03d17b64b6e0c7237b9d90b5f50545e9d91d81",
       "ok": true,
       "previousContentHash": "a2d0a0ee018112bd69572dd4e519c2ff6936c7d75a26cb834a74766763b08a2d",
-      "contentChanged": false
+      "contentChanged": true
     },
     {
       "sourceId": "source-ai-enforcement-framework",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "checkedAt": "2026-11-29T14:17:14.825Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "The enforcement framework of the AI Act | Shaping Europe’s digital future",
-      "contentHash": "8cdb40f4224cf386395388c605510128634b9659dd9023efd33aa0e9fba42caf",
+      "contentHash": "51d415e17c674e35c99c7a1a0f64b73977c5a4fd381cf420b9efb073867cc39e",
       "ok": true,
       "previousContentHash": "8cdb40f4224cf386395388c605510128634b9659dd9023efd33aa0e9fba42caf",
-      "contentChanged": false
+      "contentChanged": true
     },
     {
       "sourceId": "source-market-surveillance",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "checkedAt": "2026-11-29T14:17:14.825Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "Market Surveillance Authorities under the AI Act | Shaping Europe’s digital future",
-      "contentHash": "71bb8437e799c3ae0ab5be574ecbb607afaf3dcbf7c476502385d41c6f076e53",
+      "contentHash": "afb8b3945c75248b09cd7b7bae0c05bfc86ee78d664555707f57c40c0548b504",
       "ok": true,
       "previousContentHash": "71bb8437e799c3ae0ab5be574ecbb607afaf3dcbf7c476502385d41c6f076e53",
-      "contentChanged": false
+      "contentChanged": true
     },
     {
       "sourceId": "source-ai-office",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "checkedAt": "2026-11-29T14:17:14.825Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "European AI Office | Shaping Europe’s digital future",
-      "contentHash": "e31ab3c87fb3a22d22c63f607bc93fab99ac977c782e5a602140b47713722ac4",
+      "contentHash": "58f9380ea52046425a12ec030c36330991996c3238525a1a214ccca31240c575",
       "ok": true,
       "previousContentHash": "e31ab3c87fb3a22d22c63f607bc93fab99ac977c782e5a602140b47713722ac4",
-      "contentChanged": false
+      "contentChanged": true
     },
     {
       "sourceId": "source-gpai-qa",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "checkedAt": "2026-11-29T14:17:14.825Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "General-Purpose AI Models in the AI Act – Questions & Answers | Shaping Europe’s digital future",
-      "contentHash": "afd58bc67e7c9ffc069a99c3f66d8f46ee4f6e965fbb7d0a55aca4c3564307c2",
+      "contentHash": "277a6a994ddbde0015e7ad62b88c3fa36650a5d3e7b4304719c5e08f174eda91",
       "ok": true,
       "previousContentHash": "afd58bc67e7c9ffc069a99c3f66d8f46ee4f6e965fbb7d0a55aca4c3564307c2",
-      "contentChanged": false
+      "contentChanged": true
     },
     {
       "sourceId": "source-fundamental-rights-request-channel",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
-      "attempts": 1,
+      "checkedAt": "2026-11-29T14:17:14.825Z",
+      "attempts": 2,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "AI Act request channel for national fundamental rights authorities | Shaping Europe’s digital future",
-      "contentHash": "f3eacf750736d236115c7bd2d2a9daf92f2c81b28337316a0fefb02448247e3f",
+      "contentHash": "d907efec9e26cd415c184c4aca117fd23e1ef7a64d92c176b8b1a36ac03dd97b",
       "ok": true,
+      "retryAfterSeconds": 10,
       "previousContentHash": "f3eacf750736d236115c7bd2d2a9daf92f2c81b28337316a0fefb02448247e3f",
-      "contentChanged": false
+      "contentChanged": true
     },
     {
       "sourceId": "source-independent-expert-support",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
-      "attempts": 1,
+      "checkedAt": "2026-11-29T14:17:14.825Z",
+      "attempts": 2,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "AI Act enforcement gets independent expert support | Shaping Europe’s digital future",
-      "contentHash": "7ac0f12519c52fb46e39e107323dfba37c5ef0be5f29b80219f1bcc124fb08d6",
+      "contentHash": "e7a3053cf8c3be285d6e15f8536358e1b792b29b08a84ef2b91c8a71a45d8ac5",
       "ok": true,
+      "retryAfterSeconds": 9.98,
       "previousContentHash": "7ac0f12519c52fb46e39e107323dfba37c5ef0be5f29b80219f1bcc124fb08d6",
-      "contentChanged": false
+      "contentChanged": true
     },
     {
       "sourceId": "source-ai-scientific-panel",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "checkedAt": "2026-11-29T14:17:14.825Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "Special meeting of the AI Scientific Panel | Shaping Europe’s digital future",
-      "contentHash": "8226391ecb5e0c817737cf8752887f45edb7fdb2cf96614c1d5c25d02e6a25f9",
+      "contentHash": "168a98a48d9a6acf49c48924355651961b7b7f61d2fe1d589ec9a4e6f5de3c0a",
       "ok": true,
       "previousContentHash": "8226391ecb5e0c817737cf8752887f45edb7fdb2cf96614c1d5c25d02e6a25f9",
-      "contentChanged": false
+      "contentChanged": true
     },
     {
       "sourceId": "source-ai-enforcement-start",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "checkedAt": "2026-11-29T14:17:14.825Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "application/pdf",
@@ -134,7 +136,7 @@
     },
     {
       "sourceId": "source-dma-investigations",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "checkedAt": "2026-11-29T14:17:14.825Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "application/pdf",
@@ -145,19 +147,19 @@
     },
     {
       "sourceId": "source-dsa-enforcement",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "checkedAt": "2026-11-29T14:17:14.825Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "title": "The enforcement framework under the Digital Services Act | Shaping Europe’s digital future",
-      "contentHash": "7754848439eef8f2769d89be3d9503408d86d46357b482200de43ae82c32c42e",
+      "contentHash": "88effdc3f6352ed63e262d859592918b40a1632ace4678e78a95a1a4a7e79b54",
       "ok": true,
       "previousContentHash": "7754848439eef8f2769d89be3d9503408d86d46357b482200de43ae82c32c42e",
-      "contentChanged": false
+      "contentChanged": true
     },
     {
       "sourceId": "source-germany-ai-act-role",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "checkedAt": "2026-11-29T14:17:14.825Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
@@ -169,7 +171,7 @@
     },
     {
       "sourceId": "source-germany-ai-act-complaints",
-      "checkedAt": "2026-11-28T17:52:57.831Z",
+      "checkedAt": "2026-11-29T14:17:14.825Z",
       "attempts": 1,
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
