@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "source": "ai-act-enforcement-tracker src/data/seed.ts + src/data/auto-matters.json",
   "items": [
     {
